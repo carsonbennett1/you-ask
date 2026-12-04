@@ -1,14 +1,18 @@
 import { useEffect, useState } from 'react'
+import infraImg from './img/infra.jpg'
+import penroseImg from './img/penrose.jpg'
 
-function Section({ label, image, alt, children }) {
+function Section({ number, question, image, alt, children }) {
   return (
     <section className="section">
       <div className="section-image">
         <img src={image} alt={alt} />
       </div>
       <div className="section-text">
-        <h2>{label}</h2>
-        {children}
+        <span className="section-label">Question {number}</span>
+        <h2>{question}</h2>
+        <span className="section-label">Answer</span>
+        <div className="answer">{children}</div>
       </div>
     </section>
   )
@@ -32,12 +36,33 @@ function QuestionsPage() {
     <>
       <a href="#/" className="back-link">&larr; Back</a>
 
-      <Section label="Question" image="https://placehold.co/400x300/e5e5e5/c62828?text=Q" alt="Question">
-        <p>What is the question you want answered? Replace this text with your question.</p>
+      <Section number={1} question="Imagine you are hiring an intern. Create a task for the candidates to complete." image={infraImg} alt="Question-1">
+        <p>
+          My task for an intern candidate would be to do research into an infrastructure and systems topic. I feel that the world of AI has produced
+          a tremendous amount of desire for new development when there is plenty of existing infrastructure that needs to be worked on.
+        </p>
+        <p>
+          As a member of the CSCU at UBC Okanagan, we spent a considerable amount of time discussing a topic for BC Hacks '26. A topic that I was rooting
+          for stressed on researching topics on current infrastructure and systems. There are plenty of outdated systems that the majority of people depend on
+          and that have significant gaps in their functionality.
+        </p>
+        <p>
+          Consider the current state of air traffic control systems. There is a considerable gap that needs to be addressed in bringing these important systems up to date.
+        </p>
       </Section>
 
-      <Section label="Answer" image="https://placehold.co/400x300/e5e5e5/c62828?text=A" alt="Answer">
-        <p>Here is the answer to the question. Replace this text with your answer.</p>
+      <Section number={2} question="What is Roger Penrose’s view on consciousness and AI? Do you agree or disagree? Explain." image={penroseImg} alt="Question-2">
+        <p>
+          I understand where Roger Penrose is coming from with his views on the naming behind Artificial Intelligence (AI), and that intelligence would involve consciousness.
+          With that said, I believe that the term artificial intelligence can be relative based on how people define intelligence. For me, intelligence does not go hand in
+          hand with consciousness. Being able to intelligently solve problems and come to a conclusion doesn't require consciousness. I would say that intelligence is founded in
+          difficult questions that have no clear answer. For example, topics of creativity, ethics, morality, religion, and philosophy that are brought on by AI indicate a higher form
+          of intelligence than pure outright problem solving.
+        </p>
+        <p>
+          I would say that if any artificial being is able to reason and engage in conversation that supersedes pure problem solving, then we could argue that the artificial intelligence
+          label does work.
+        </p>
       </Section>
     </>
   )

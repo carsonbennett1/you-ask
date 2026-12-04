@@ -53,17 +53,46 @@ main {
 
 .section {
   display: flex;
-  gap: 1.5rem;
+  align-items: flex-start;
+  gap: 2rem;
   background: var(--white);
   border-left: 4px solid var(--red);
-  padding: 1.5rem;
-  margin-bottom: 1.5rem;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  border-radius: 6px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 .section-image { flex: 0 0 30%; }
-.section-image img { width: 100%; height: auto; display: block; border-radius: 4px; }
-.section-text { flex: 1 1 70%; }
-.section-text h2 { margin-top: 0; color: var(--red); }
+.section-image img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+  border-radius: 4px;
+}
+.section-text { flex: 1 1 70%; min-width: 0; }
+.section-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--grey);
+  margin-bottom: 0.4rem;
+}
+.section-text h2 {
+  margin: 0 0 1.25rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--grey-light);
+  color: var(--red);
+  font-size: 1.35rem;
+  line-height: 1.4;
+}
+.answer p {
+  margin: 0 0 1rem;
+  line-height: 1.7;
+}
+.answer p:last-child { margin-bottom: 0; }
 
 .footer {
   background: var(--grey-dark);
