@@ -77,7 +77,7 @@ function AuthorPage() {
         <p>Hello! I'm Carson.
         </p>
         <p>
-          I Hope this website finds you well. This was built with the intention of answering your questions in a 
+          I hope this website finds you well. This was built with the intention of answering your questions in a 
           different and somewhat unique way. I hope you enjoy looking around and reading the responses.
         </p>
         <p>
@@ -112,7 +112,7 @@ function QuestionsPage() {
         </p>
         <p>
           As a member of the CSCU at UBC Okanagan, we spent a considerable amount of time discussing a topic for BC Hacks '26. A topic that I was rooting
-          for stressed on researching topics on current infrastructure and systems. There are plenty of outdated systems that the majority of people depend on
+          for stressed researching topics on current infrastructure and systems. There are plenty of outdated systems that the majority of people depend on
           and that have significant gaps in their functionality.
         </p>
         <p>
@@ -122,15 +122,23 @@ function QuestionsPage() {
 
       <Section number={2} question="What is Roger Penrose’s view on consciousness and AI? Do you agree or disagree? Explain." image={penroseImg} alt="Question-2">
         <p>
-          I understand where Roger Penrose is coming from with his views on the naming behind Artificial Intelligence (AI), and that intelligence would involve consciousness.
-          With that said, I believe that the term artificial intelligence can be relative based on how people define intelligence. For me, intelligence does not go hand in
+          Roger Penrose's view on consciousness and AI is that we can't call machines intelligent as that would imply that they have consciousness. Penrose does not subscribe to the
+          idea that machines are capable of consciousness, so labeling them as AI is incorrect. He argues that intelligence is not solely computational.
+        </p>
+        <p>
+          I agree and understand where Roger Penrose is coming from with his views on the naming behind Artificial Intelligence (AI), and that intelligence would involve consciousness.
+          With that said, I also somewhat disagree and would argue that the term artificial intelligence can be relative based on how people define intelligence. For me, intelligence does not go hand in
           hand with consciousness. Being able to intelligently solve problems and come to a conclusion doesn't require consciousness. I would say that intelligence is founded in
-          difficult questions that have no clear answer. For example, topics of creativity, ethics, morality, religion, and philosophy that are brought on by AI indicate a higher form
+          complex topics overall - for example, topics of creativity, ethics, morality, religion, and philosophy that are brought on by AI indicate a higher form
           of intelligence than pure outright problem solving.
         </p>
         <p>
-          I would say that if any artificial being is able to reason and engage in conversation that supersedes pure problem solving, then we could argue that the artificial intelligence
-          label does work.
+          While I can argue about the definition of intelligence, I do agree with Penrose that machines do not necessarily achieve the same levels of intelligence or consciousness when solving
+          problems. AI is able to follow a set of rules and understood patterns to solve problems, but it does not have the ability to learn through trial and error in the same way that humans do.
+        </p>
+        <p>
+          In conclusion, I would say that I both agree and disagree with Penrose's views. I agree that machine intelligence is often exaggerated for its abilities, but I would also stress that
+          AI in itself is still a form of intelligence, just not the same as human intelligence.
         </p>
       </Section>
     </>
