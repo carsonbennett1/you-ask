@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import infraImg from './img/infra.jpg'
 import penroseImg from './img/penrose.jpg'
+import toyota2Img from './img/toyota2.jpeg'
 
 function Section({ number, question, image, alt, children }) {
   return (
@@ -24,9 +25,55 @@ function HomePage() {
       <div className="hero">
         <h1 className="site-title">you-ask</h1>
       </div>
-      <a href="#/questions" className="ask-button">
-        if you-ask, you shall receive
-      </a>
+      <nav className="home-buttons">
+        <a href="#/questions" className="ask-button">
+          if you-ask, you shall receive
+        </a>
+        <a href="#/behind-the-scenes" className="ask-button">
+          behind the scenes
+        </a>
+        <a href="#/author" className="ask-button">
+          meet the author
+        </a>
+      </nav>
+    </>
+  )
+}
+
+function BehindTheScenesPage() {
+  return (
+    <>
+      <a href="#/" className="back-link">&larr; Back</a>
+      <h2 className="page-heading">behind the scenes</h2>
+      <p>Coming soon.</p>
+    </>
+  )
+}
+
+function AuthorPage() {
+  return (
+    <>
+      <a href="#/" className="back-link">&larr; Back</a>
+      <div className="hero" style={{ '--hero-image': `url(${toyota2Img})` }}>
+        <h1 className="site-title">carson</h1>
+      </div>
+      <section className="author-body">
+        <p>Hello! I'm Carson.
+        </p>
+        <p>
+          I Hope this website finds you well. This was built with the intention of answering your questions in a 
+          different and somewhat unique way. I hope you enjoy looking around and reading the responses.
+        </p>
+        <p>
+          I'm also a huge Toyota Supra fan, so I figured the pictures and colours would be a good fit. 
+        </p>
+        <p>
+          Thank you for your time!
+        </p>
+        <p>
+          - Carson
+        </p>
+      </section>
     </>
   )
 }
@@ -83,7 +130,10 @@ export default function App() {
   return (
     <>
       <main>
-        {route === '#/questions' ? <QuestionsPage /> : <HomePage />}
+        {route === '#/questions' ? <QuestionsPage />
+          : route === '#/behind-the-scenes' ? <BehindTheScenesPage />
+          : route === '#/author' ? <AuthorPage />
+          : <HomePage />}
       </main>
 
       <footer className="footer">
