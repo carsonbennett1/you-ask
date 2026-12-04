@@ -152,3 +152,48 @@ main {
 }
 .author-body p { margin: 0 0 1rem; }
 .author-body p:last-child { margin-bottom: 0; }
+
+.page-intro { margin-top: 0; color: var(--grey); }
+
+.timeline {
+  list-style: none;
+  margin: 2rem 0 4rem;
+  padding: 0 0 0 2rem;
+  border-left: 2px solid var(--red);
+}
+.timeline-item {
+  position: relative;
+  background: var(--white);
+  border-radius: 6px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: calc(-2rem - 7px);
+  top: 1.5rem;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--red);
+  border: 2px solid var(--grey-light);
+}
+.timeline-item time {
+  font-weight: 700;
+  color: var(--red);
+}
+.timeline-step {
+  margin-left: 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--grey);
+}
+.timeline-item p {
+  margin: 0.75rem 0 0;
+  line-height: 1.7;
+  white-space: pre-line;
+}

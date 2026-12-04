@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import infraImg from './img/infra.jpg'
 import penroseImg from './img/penrose.jpg'
 import toyota2Img from './img/toyota2.jpeg'
+import prompts from './prompts.js'
 
 function Section({ number, question, image, alt, children }) {
   return (
@@ -45,7 +46,21 @@ function BehindTheScenesPage() {
     <>
       <a href="#/" className="back-link">&larr; Back</a>
       <h2 className="page-heading">behind the scenes</h2>
-      <p>Coming soon.</p>
+      <p className="page-intro">The prompts given to Claude to build this site, in order.</p>
+      <ol className="timeline">
+        {prompts.map((prompt, i) => (
+          <li key={prompt.time} className="timeline-item">
+            <time dateTime={prompt.time}>
+              {new Date(prompt.time).toLocaleString(undefined, {
+                month: 'short', day: 'numeric', year: 'numeric',
+                hour: 'numeric', minute: '2-digit',
+              })}
+            </time>
+            <span className="timeline-step">Prompt {i + 1}</span>
+            <p>{prompt.text}</p>
+          </li>
+        ))}
+      </ol>
     </>
   )
 }
