@@ -73,6 +73,7 @@ function AuthorPage() {
         <h1 className="site-title">carson</h1>
       </div>
       <section className="author-body">
+        <span className="section-label">Words from Author</span>
         <p>Hello! I'm Carson.
         </p>
         <p>
@@ -88,6 +89,12 @@ function AuthorPage() {
         <p>
           - Carson
         </p>
+      </section>
+      <section className="author-links">
+        <span className="section-label">Codebase</span>
+        <a href="https://github.com/carsonbennett1/you-ask" target="_blank" rel="noopener noreferrer">
+          github.com/carsonbennett1/you-ask
+        </a>
       </section>
     </>
   )
