@@ -15,13 +15,6 @@ function Section({ label, image, alt, children }) {
 export default function App() {
   return (
     <>
-      <header className="header">
-        <nav>
-          <span className="logo">you-ask</span>
-          <a href="#">Home</a>
-        </nav>
-      </header>
-
       <main>
         <h1 className="site-title">you-ask</h1>
 
